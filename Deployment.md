@@ -7,7 +7,7 @@ Diff Monster (currently) requires Firebase Auth, Firebase Database, Firebase Hos
 
 ## Install tools
 
-* Node.js (recommend LTS)
+* Node.js (8.x is recommended. **10.x does not work**)
 * [Yarn](https://yarnpkg.com/en/docs/install)
 * Firebase CLI: `yarn global add firebase-tools`
 
